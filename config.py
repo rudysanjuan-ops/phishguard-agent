@@ -6,8 +6,14 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-MODEL_PROVIDER = os.getenv("MODEL_PROVIDER", "ollama")  # ollama | gemini (Stage 2)
 ONLINE_LOOKUPS = os.getenv("ONLINE_LOOKUPS", "true").lower() == "true"
+
+# AI models (Stage 2). Personal-data hiding always uses local Ollama.
+MODEL_PROVIDER = os.getenv("MODEL_PROVIDER", "ollama").lower()  # ollama | gemini
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen3:14b")
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini/gemini-2.5-flash")
 
 # Official domains of commonly impersonated brands. A domain that looks like
 # one of these (but is not it) is flagged as a lookalike.

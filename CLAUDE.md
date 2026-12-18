@@ -18,6 +18,8 @@ and readable enough to explain in an interview.
   placeholders only.
 - Write tests for each module (`pytest`). Tests must not need the internet:
   pass `online=False` or mock WHOIS/DNS.
+- Personal-data hiding always runs on local Ollama, never a cloud model.
+- AI guards live in code (source verification, consistency check), not only in prompts.
 - Commit only when the user asks.
 
 ## Layout
@@ -25,8 +27,10 @@ and readable enough to explain in an interview.
 - `checks/headers.py`, `checks/links.py` — return `Signal`s (facts + evidence), no points
 - `scoring.py` — the `RULES` table turns signals into points, reasons and ATT&CK IDs
 - `app.py` — Gradio UI
-- `agents/` — Stage 2 (research + report agents)
+- `ai_agents/` — privacy (local PII hiding), research agent, report agent, pipeline.
+  Never name a folder `agents/`: it hides the OpenAI Agents SDK package.
 
 ## Commands
 - Tests: `.venv/bin/python -m pytest`
+- Live AI test (needs Ollama): `PHISHGUARD_LIVE=1 .venv/bin/python -m pytest tests/test_live.py`
 - Run UI: `.venv/bin/python app.py`

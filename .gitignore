@@ -1,0 +1,16 @@
+# Secrets: never commit
+.env
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Gradio / exports
+.gradio/
+exports/
+
+# macOS
+.DS_Store

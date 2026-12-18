@@ -1,0 +1,32 @@
+Return-Path: <noreply@account-paypa1.test>
+Received: from unknown (unknown [203.0.113.45])
+	by mx.example.org with SMTP; Sun, 06 Dec 2026 22:40:01 +0000
+Authentication-Results: mx.example.org;
+	spf=softfail smtp.mailfrom=account-paypa1.test;
+	dkim=fail header.d=account-paypa1.test;
+	dmarc=fail header.from=account-paypa1.test
+From: PayPal Service <noreply@account-paypa1.test>
+To: user@example.org
+Subject: Final notice: update your payment information
+Date: Sun, 06 Dec 2026 22:40:01 +0000
+Message-ID: <x9@account-paypa1.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+
+Final notice. Update your payment details immediately to avoid losing access.
+Update here: http://203.0.113.45/paypal/update
+Or use our short link: https://bit.ly/3xAmPle
+
+--b1
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Final notice. Update your payment details immediately to avoid losing access.</p>
+<p><a href="http://203.0.113.45/paypal/update">Update payment</a></p>
+<p>Or use our short link: <a href="https://bit.ly/3xAmPle">https://bit.ly/3xAmPle</a></p>
+</body></html>
+
+--b1--

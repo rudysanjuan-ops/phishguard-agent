@@ -1,0 +1,10 @@
+# Stage 1
+gradio==6.33.0
+dkimpy==1.1.8
+checkdmarc==6.0.4
+dnspython==2.9.2
+tldextract==5.4.0
+python-whois==0.9.6
+rapidfuzz==3.14.7
+python-dotenv==1.2.4
+pytest==9.2.0
